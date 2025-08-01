@@ -1,19 +1,35 @@
+//----------------------------------------------------------------------------
 // Amaury Manuel Santana Barrios - A01708442
 // Archivo: main.cpp
 // Descripción:
 // Interfaz principal con menú para registrar transacciones
 // (ingresos y gastos) y mostrar el resumen financiero mensual.
+//----------------------------------------------------------------------------
 
-#include <iostream>     // Para impresión y entrada estándar
+//----------------------------------------------------------------------------
+/*
+*Nombre:Angel Miguel Paredes
+*Correo:angelmiguelparedes@gmail.com
+*Github:@RgeditV1
+*Fecha: 2025-08-01
+*Version: beta 0.1
+*Descripcion: Correcion de Caracteres unicode y estructuracion del programa
+*/
+//----------------------------------------------------------------------------
+
+
+#include <iostream>
+#include <locale>     // Para impresión y entrada estándar
 #include <string>       // Para el uso de strings
 
 // Bibliotecas con las clases del proyecto
-#include "categoria.h"
-#include "ingreso.h"
-#include "gasto.h"
-#include "resumenmensual.h"
+#include "include/categoria.h"
+#include "include/ingreso.h"
+#include "include/gasto.h"
+#include "include/resumenmensual.h"
 
-using namespace std;
+using std::cout;
+using std::cin;
 
 // limpiarEntrada()
 // Limpia errores en cin y descarta entrada inválida del búfer
@@ -23,7 +39,8 @@ void limpiarEntrada() {
 }
 
 int main() {
-    int mes, anio;
+    setlocale(LC_ALL, "es_ES.UTF-8"); // Configurar los caracteres a UTF-8 Español
+    int mes, año;
 
     cout << " Bienvenido al Gestor de Finanzas \n";
 
@@ -38,15 +55,15 @@ int main() {
 
     // Solicita y valida el año
     cout << "Ingresa el año (ejemplo: 2025): ";
-    cin >> anio;
-    while (cin.fail() || anio < 2024 || anio > 2100) {
+    cin >> año;
+    while (cin.fail() || año < 2024 || año > 2100) {
         cout << "Año inválido, intenta con un año razonable: ";
         limpiarEntrada();
-        cin >> anio;
+        cin >> año;
     }
 
     // Crea el resumen del mes con el año proporcionado
-    ResumenMensual resumen(mes, anio);
+    ResumenMensual resumen(mes, año);
 
     // Menú principal interactivo
     bool salir = false;

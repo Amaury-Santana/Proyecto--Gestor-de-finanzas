@@ -3,8 +3,7 @@
 // Descripción: Define la clase Gasto que representa una transacción
 // Incluye tipo de pago y si es deducible.
 
-#ifndef GASTO_H
-#define GASTO_H
+#pragma once
 
 #include "transaccion.h"
 using namespace std;
@@ -42,5 +41,3 @@ public:
     // Retorna false ya que es un gasto
     bool esIngreso() const;
 };
-
-#endif

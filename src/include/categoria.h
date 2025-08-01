@@ -3,8 +3,7 @@
 // Descripción: Representa una categoría que clasifica una transacción como
 // ingreso o gasto (por ejemplo: Comida, Sueldo, Transporte, etc.)
 
-#ifndef CATEGORIA_H
-#define CATEGORIA_H
+#pragma once
 
 #include <string>
 using namespace std;
@@ -29,5 +28,3 @@ public:
     // Retorna el tipo asociado ("Gasto" o "Ingreso")
     string getTipo();
 };
-
-#endif

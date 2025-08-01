@@ -1,6 +1,6 @@
 //resumenmensual.cpp
 
-#include "resumenmensual.h"
+#include "../include/resumenmensual.h"
 #include <iostream>     // Para cout
 #include <iomanip>      // Para setprecision
 using namespace std;

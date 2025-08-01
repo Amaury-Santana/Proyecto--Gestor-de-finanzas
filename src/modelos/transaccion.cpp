@@ -1,6 +1,6 @@
 //transaccion.cpp
 
-#include "transaccion.h"
+#include "../include/transaccion.h"
 
 // Constructor por defecto
 // Inicializa valores vacíos o nulos

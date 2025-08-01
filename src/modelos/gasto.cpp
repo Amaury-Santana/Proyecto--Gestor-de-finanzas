@@ -1,6 +1,6 @@
 //gasto.cpp
 
-#include "gasto.h"
+#include "../include/gasto.h"
 
 
 // Constructor por defecto:

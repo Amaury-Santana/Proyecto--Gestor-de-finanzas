@@ -3,8 +3,7 @@
 // Descripción: Define la clase ResumenMensual, que organiza, almacena y
 // resume transacciones de un mes específico.
 
-#ifndef RESUMENMENSUAL_H
-#define RESUMENMENSUAL_H
+#pragma once
 
 #include "transaccion.h"
 
@@ -46,5 +45,3 @@ public:
     // Devuelve el número total de transacciones
     int getCantidadTransacciones();
 };
-
-#endif

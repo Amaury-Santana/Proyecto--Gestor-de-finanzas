@@ -1,6 +1,6 @@
 // categoria.cpp
 
-#include "categoria.h"
+#include "../include/categoria.h"
 
 
 // Constructor por defecto:

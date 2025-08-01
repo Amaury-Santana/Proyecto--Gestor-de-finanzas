@@ -3,8 +3,7 @@
 // Descripción: Define la clase Ingreso que representa una transacción de
 // entrada de dinero, como salario, beca, etc.
 
-#ifndef INGRESO_H
-#define INGRESO_H
+#pragma once
 
 #include "transaccion.h"
 using namespace std;
@@ -37,5 +36,3 @@ public:
     // Retorna true ya que es un ingreso
     bool esIngreso() const;
 };
-
-#endif

@@ -1,6 +1,6 @@
 //ingreso.cpp
 
-#include "ingreso.h"
+#include "../include/ingreso.h"
 
 
 // Constructor por defecto:

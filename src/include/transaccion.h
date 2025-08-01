@@ -3,8 +3,7 @@
 // Descripción: Clase abstracta base para representar una transacción
 // financiera. Es la superclase de Ingreso y Gasto.
 
-#ifndef TRANSACCION_H
-#define TRANSACCION_H
+#pragma once
 
 #include <string>
 #include "categoria.h"
@@ -59,4 +58,3 @@ public:
     virtual ~Transaccion() {}
 };
 
-#endif

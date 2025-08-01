@@ -28,14 +28,40 @@ El programa implementa un menú interactivo donde el usuario puede:
 - Intentar instanciar la clase abstracta Transaccion.
 - Ingresar texto donde se espera un número (ej. monto o opción de menú)
 
+# Compilacion-Ejecucion
 
+- Si utilizas <b>vs Code</b> asegurate de crear los Archivos <b>tasks.json</b> y <b>launch.json</b> con las siguientes configuraciones....
 
-# Compilación y ejecución
+```shell
+#task.json
+"tasks": [
+        {
+            "type": "shell",
+            "label": "compila todo en (g++) para Windows y Linux",
+            "command": "g++",
+            "args": [
+                "-g",
+                "-fdiagnostics-color=always",
+                "-I",
+                "${workspaceFolder}/src/include",
+                "${workspaceFolder}/src/modelos/*.cpp",
+                "${workspaceFolder}/src/main.cpp",
+                "-o",
+                "${fileDirname}/../bin/gestor finanzas"
+            ],
 
-### Compilar:
+```
+```shell
+#launch.json
+"program": "${fileDirname}/../bin/gestor finanzas",
+```
+
+- Si en cambio vas a compilar con la terminal solo usa los sgtes comandos
+
 ```bash
-g++ categoria.cpp transaccion.cpp ingreso.cpp gasto.cpp resumenmensual.cpp main.cpp -o gestor_finanzas
-./gestor_finanzas      # En Linux o mac
-gestor_finanzas.exe    # En Windows
+g++ -g -fdiagnostics-color=always -Wall -I "src\include" "src\modelos\*.cpp" "src\main.cpp" -o "bin\gestor finanzas"
 
+#Para ejecutar desplazate a la carpeta bin
+./"gestor finanzas" #Linux
+"gestor finanzas.exe" #Windows
 
